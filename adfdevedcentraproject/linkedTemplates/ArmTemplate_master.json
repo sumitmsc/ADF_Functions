@@ -467,9 +467,6 @@
 					"LS_EVENTFILES_accountKey": {
 						"value": "[parameters('LS_EVENTFILES_accountKey')]"
 					},
-					"LS_MANUALFILE_PARQUET_accountKey": {
-						"value": "[parameters('LS_MANUALFILE_PARQUET_accountKey')]"
-					},
 					"AzureDataLakeStorage1_properties_typeProperties_url": {
 						"value": "[parameters('AzureDataLakeStorage1_properties_typeProperties_url')]"
 					},
@@ -526,9 +523,6 @@
 					},
 					"LS_EVENTFILES_properties_typeProperties_url": {
 						"value": "[parameters('LS_EVENTFILES_properties_typeProperties_url')]"
-					},
-					"LS_MANUALFILE_PARQUET_properties_typeProperties_url": {
-						"value": "[parameters('LS_MANUALFILE_PARQUET_properties_typeProperties_url')]"
 					}
 				}
 			},
@@ -547,6 +541,9 @@
 				"parameters": {
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
+					},
+					"LS_MANUALFILE_PARQUET_accountKey": {
+						"value": "[parameters('LS_MANUALFILE_PARQUET_accountKey')]"
 					},
 					"LS_MULTICSV_accountKey": {
 						"value": "[parameters('LS_MULTICSV_accountKey')]"
@@ -586,6 +583,9 @@
 					},
 					"SapEcc1_password": {
 						"value": "[parameters('SapEcc1_password')]"
+					},
+					"LS_MANUALFILE_PARQUET_properties_typeProperties_url": {
+						"value": "[parameters('LS_MANUALFILE_PARQUET_properties_typeProperties_url')]"
 					},
 					"LS_MULTICSV_properties_typeProperties_url": {
 						"value": "[parameters('LS_MULTICSV_properties_typeProperties_url')]"
