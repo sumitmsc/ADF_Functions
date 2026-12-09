@@ -1,0 +1,291 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevedcentraproject"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage10_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage11_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage12_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage13_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage2_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage3_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage4_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage5_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage6_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage7_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage8_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage9_accountKey": {
+			"value": ""
+		},
+		"DS_CSVBULKDATA_accountKey": {
+			"value": ""
+		},
+		"DS_SQLSERVER_password": {
+			"value": ""
+		},
+		"DS_SQLSRVER_PARQU_SINK_accountKey": {
+			"value": ""
+		},
+		"LS_ADLS_CSV_PARQ_accountKey": {
+			"value": ""
+		},
+		"LS_ADLS_CSV_PARQ_SINK_accountKey": {
+			"value": ""
+		},
+		"LS_BULK_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_EVENTFILES_accountKey": {
+			"value": ""
+		},
+		"LS_MANUALFILE_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_MULTICSV_accountKey": {
+			"value": ""
+		},
+		"LS_MULTICSV1_accountKey": {
+			"value": ""
+		},
+		"LS_MULTICSV3_accountKey": {
+			"value": ""
+		},
+		"LS_MULTIPLE_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_SOURCE_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_SOURCE_CSV2_accountKey": {
+			"value": ""
+		},
+		"LS_SQLSERVER_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_ADVENTUREWORKSDB_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_AW_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_AW_DB_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_WB_password": {
+			"value": ""
+		},
+		"LS_SQLSRVER_PARQU_password": {
+			"value": ""
+		},
+		"LS_SQL_ADLSLINK_accountKey": {
+			"value": ""
+		},
+		"LS_SRC_SQLSERVER_TO_ADLS_password": {
+			"value": ""
+		},
+		"LS_Sink_Parquet_accountKey": {
+			"value": ""
+		},
+		"SapEcc1_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://adlsdevedwardsstorageacc.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage10_properties_typeProperties_url": {
+			"value": "https://salesstoragepractice.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage11_properties_typeProperties_url": {
+			"value": "https://salesstoragepractice.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage12_properties_typeProperties_url": {
+			"value": "https://salesstoragepractice.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage13_properties_typeProperties_url": {
+			"value": "https://salesstoragepractice.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage2_properties_typeProperties_url": {
+			"value": "https://adlsdevexcelsource.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage3_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage4_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage5_properties_typeProperties_url": {
+			"value": "https://adlsdevexcelsource.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage6_properties_typeProperties_url": {
+			"value": "https://adlsdevexcelsource.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage7_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage8_properties_typeProperties_url": {
+			"value": "https://salesstoragepractice.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage9_properties_typeProperties_url": {
+			"value": "https://salesstoragepractice.dfs.core.windows.net/"
+		},
+		"DS_CSVBULKDATA_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvtriggerdemo.dfs.core.windows.net/"
+		},
+		"DS_SQLSERVER_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"DS_SQLSERVER_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"DS_SQLSERVER_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"DS_SQLSRVER_PARQU_SINK_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"LS_ADLS_CSV_PARQ_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"LS_ADLS_CSV_PARQ_SINK_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"LS_BULK_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvouttrigger14.dfs.core.windows.net/"
+		},
+		"LS_EVENTFILES_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvtriggerdemo.dfs.core.windows.net/"
+		},
+		"LS_MANUALFILE_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvouttrigger14.dfs.core.windows.net/"
+		},
+		"LS_MULTICSV_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"LS_MULTICSV1_properties_typeProperties_url": {
+			"value": "https://adlsdevexcelsource.dfs.core.windows.net/"
+		},
+		"LS_MULTICSV3_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"LS_MULTIPLE_CSV_properties_typeProperties_url": {
+			"value": "https://adlsdevexcelsource.dfs.core.windows.net/"
+		},
+		"LS_SOURCE_CSV_properties_typeProperties_url": {
+			"value": "https://adlsdevexcelsource.dfs.core.windows.net/"
+		},
+		"LS_SOURCE_CSV2_properties_typeProperties_url": {
+			"value": "https://adlsdevexcelsource.dfs.core.windows.net/"
+		},
+		"LS_SQLSERVER_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"LS_SQLSERVER_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"LS_SQLSERVER_ADVENTUREWORKSDB_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_ADVENTUREWORKSDB_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"LS_SQLSERVER_ADVENTUREWORKSDB_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"LS_SQLSERVER_AW_properties_typeProperties_server": {
+			"value": "./SQLSERVER"
+		},
+		"LS_SQLSERVER_AW_properties_typeProperties_database": {
+			"value": "AdventureWorks25"
+		},
+		"LS_SQLSERVER_AW_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"LS_SQLSERVER_AW_DB_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_AW_DB_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"LS_SQLSERVER_AW_DB_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"LS_SQLSERVER_WB_properties_typeProperties_server": {
+			"value": "./SQLSERVER"
+		},
+		"LS_SQLSERVER_WB_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"LS_SQLSERVER_WB_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"LS_SQLSRVER_PARQU_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_SQLSRVER_PARQU_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"LS_SQLSRVER_PARQU_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"LS_SQL_ADLSLINK_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"LS_SRC_SQLSERVER_TO_ADLS_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_SRC_SQLSERVER_TO_ADLS_properties_typeProperties_database": {
+			"value": "SQLMigration"
+		},
+		"LS_SRC_SQLSERVER_TO_ADLS_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"LS_Sink_Parquet_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstorage.dfs.core.windows.net/"
+		},
+		"RestService1_properties_typeProperties_url": {
+			"value": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"SapEcc1_properties_typeProperties_url": {
+			"value": "httpdata"
+		},
+		"SapEcc1_properties_typeProperties_username": {
+			"value": "AzureTesting"
+		},
+		"EVENTTRIGGER_MANUAL_properties_typeProperties_scope": {
+			"value": "/subscriptions/8c6c1ba0-7bf5-4be0-8613-c7418e7d91a4/resourceGroups/rgdevdemodata/providers/Microsoft.Storage/storageAccounts/adlsdevcsvtriggerdemo"
+		},
+		"integrationRuntime13_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/8c6c1ba0-7bf5-4be0-8613-c7418e7d91a4/resourcegroups/rg_dev_edwards/providers/Microsoft.DataFactory/factories/adfdevedwardsprojectdf/integrationruntimes/integrationRuntime1"
+		}
+	}
+}
