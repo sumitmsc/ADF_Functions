@@ -1,0 +1,19 @@
+{
+	"name": "Binary1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureDataLakeStorage3",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Binary",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "data_4d6ac63e-368f-4656-8888-9836aaf85eac_6b15b8d8-495a-40f1-9627-b321d7525d6d.parquet",
+				"fileSystem": "restapiparquet"
+			}
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

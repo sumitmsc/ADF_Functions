@@ -1,0 +1,17 @@
+{
+	"name": "LS_SQLSERVER_WB",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "./SQLSERVER",
+			"database": "AdventureWorks2025",
+			"encrypt": "optional",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "AzureTesting",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDMxQzVGRTlGLTlDNTgtNENBQS05MTQ5LTc2MTU2N0ZBRDQzNV82OTEwOTI3Ni1kMTRjLTQwYTItOWUzMi01YTZiNjFhM2ZlODUiDQp9"
+		}
+	}
+}

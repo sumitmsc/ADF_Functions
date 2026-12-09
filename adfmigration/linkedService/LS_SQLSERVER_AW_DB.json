@@ -1,0 +1,21 @@
+{
+	"name": "LS_SQLSERVER_AW_DB",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": ".\\SQLEXPRESS",
+			"database": "AdventureWorks2025",
+			"encrypt": "optional",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "AzureTesting",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJmNGEyYjlkMC05MWJmLTQ0MTMtYWVhYS00N2RmMDIxOTRmOWEiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntime13",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
